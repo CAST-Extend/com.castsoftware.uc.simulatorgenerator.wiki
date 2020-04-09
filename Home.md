@@ -31,8 +31,8 @@ This extension generates an Excel file that allows to simulate the grade impact 
 When you want to do a grade / effort simulation  
 When you don't have access to the Cast environment, or only access trough the Engineering dashboard REST API, and not able to use Action Plan Optimizer.      
     
-Not when you want to inititialize/inject an action plan in then Engineering dashboard
-Not when you want to select a specific list of violations     
+Not when you want to inititialize/inject an action plan in then Engineering dashboard     
+Not when you want to select a specific list of violations    
 Not when you want to prioritize violations on the TRI, PRI, ...    
 
 <a name="aipcompatibility"></a>
