@@ -83,5 +83,8 @@ None
 - Only the Full application mode is covered. The legacy consolidation mode like Aggregation by Number of Artifacts, ... is not managed  
 <a name="rn"></a>
 # Release Notes
+## Version 1.0.2
+Add an option to extract the violations
+Minor fixes
 ## Version 1.0.1
 * Initial version published  
