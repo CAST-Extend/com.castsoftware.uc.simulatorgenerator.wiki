@@ -72,7 +72,7 @@ N/A
 
 <a name="knownIssues"></a>
 # Known issues
-None
+The Grade delta formulas % are not correct. They can be fixed in Excel until a new version is released. You need to replace A-B par (A-B)/A.
 
 <a name="limitations"></a>
 - Only the last snapshot data are exported in the Excel file  
