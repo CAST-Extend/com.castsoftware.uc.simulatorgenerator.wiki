@@ -83,14 +83,15 @@ None
 # Release Notes
 ## Version 1.1.0
 Rules grades :  
-- Add a column "Grade improvement priority" to show the quality rules that have the highest impact on technical criteria / health factors grades  
-- Add a column "Nb violations to fix on this rule before rule grade improvement"
-- Add a column "Nb rules to fix before TC grade improvement" when several critical rules are impacting the TC grade to 1
-- Add a column "Nb violations to fix on the TC rules before TC grade improvement", same reason as above line
+- Add a column "Grade improvement priority" to show the quality rules that have the highest impact on technical criteria / health factors grades    
+- Add a column "Nb violations to fix on this rule before rule grade improvement"  
+- Add a column "Nb rules to fix before TC grade improvement" when several critical rules are impacting the TC grade to 1  
+- Add a column "Nb violations to fix on the TC rules before TC grade improvement", same reason as above line  
 - Add a column "Technical criterion" 
 Fix the grade delta formula  
 Fix the connection to AIP Console integrated Rest API  
-The url must now include /rest   
+The url must now include /rest  
+Simplify the template batch file  
 ## Version 1.0.3
 Minor improvements & fixes
 ## Version 1.0.2
