@@ -81,7 +81,8 @@ None
 - Only the last snapshot data are exported in the Excel file  
 - Only the Full application aggregation mode and also aggregation by number of artifacts are covered. The other legacy consolidation mode like Aggregation by Number of Lines of code, ... are not managed
 - Since 1.1.0 when the Rules Grade / Nb violations for action is manually changed, you need to wait 3-4 seconds (or type enter and it will be more quick to answer)
-- For the Aggregation by number of artifacts, the Grade improvement pritority/opportunity are not correct, since not using the module weights. 
+- For the Aggregation by number of artifacts, the Grade improvement pritority/opportunity are not correct, since not using the module weights.   
+- Excel 2019, Excel 2021, Excel 365 are required since Excel formulas are using MAXIFS/MINIFS supported only starting Excel 2019
 <a name="rn"></a>
 # Release Notes
 ## Version 1.3.0
