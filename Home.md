@@ -85,6 +85,8 @@ None
 - Excel 2019, Excel 2021 or Excel 365 are required since Excel formulas are using MAXIFS/MINIFS supported only starting Excel 2019
 <a name="rn"></a>
 # Release Notes
+## Version 1.3.1
+Fix an issue for latest versions of xlsxwritter module where utils.excel.writter is deprecated 
 ## Version 1.3.0
 Fix an grade simulation issue when having a 100% threshold as the threshold expected for 1, 2, 3 and 4 grades (8.3.40+) + fix the Green IT metric id 
 ## Version 1.2.3
