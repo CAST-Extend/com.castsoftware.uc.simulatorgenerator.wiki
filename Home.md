@@ -86,13 +86,12 @@ None
 <a name="rn"></a>
 # Release Notes
 ## Version 1.3.2
-Version 1.3.2
 When load violations option is enabled :  
-	Fix the "Nb violations for action" formula when the Violations extraction is selected
-	Disable the URLs in Excel for 65K+ lines, to avoid an Excel limition
-	Fix the URL links for integrated engineering dashboard
-	Rename Violations tab
-	Improve violations loading progress in the logs
+	Fix the "Nb violations for action" formula when the Violations extraction is selected  
+	Disable the URLs in Excel for 65K+ lines, to avoid an Excel limition  
+	Fix the URL links for integrated engineering dashboard  
+	Rename Violations tab  
+	Improve violations loading progress in the logs  
 ## Version 1.3.1
 Fix an issue for latest versions of xlsxwritter module where utils.excel.writter is deprecated 
 ## Version 1.3.0
