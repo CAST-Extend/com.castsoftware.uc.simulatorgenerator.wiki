@@ -91,27 +91,27 @@ None
 # Release Notes
 ## Version 1.3.2
 This release provides the following enhancements in the case the `Load violations` option is enabled :  
-# Fix the "Nb violations for action" formula when the Violations extraction is selected  
-# Disable the URLs in Excel for 65K+ lines, to avoid an Excel limitation  
-# Fix the URL links for integrated engineering dashboard  
-# Rename Violations tab  
-# Improve violations loading progress in the logs  
+* Fix the "Nb violations for action" formula when the Violations extraction is selected  
+* Disable the URLs in Excel for 65K+ lines, to avoid an Excel limitation  
+* Fix the URL links for integrated engineering dashboard  
+* Rename Violations tab  
+* Improve violations loading progress in the logs  
 
 ## Version 1.3.1
-# Fix an issue for latest versions of xlsxwritter module where utils.excel.writter is deprecated 
+* Fix an issue for latest versions of xlsxwritter module where utils.excel.writter is deprecated 
 
 ## Version 1.3.0
-# Fix an grade simulation issue when having a 100% threshold as the threshold expected for 1, 2, 3 and 4 grades (8.3.40+) + fix the Green IT metric id 
+* Fix an grade simulation issue when having a 100% threshold as the threshold expected for 1, 2, 3 and 4 grades (8.3.40+) + fix the Green IT metric id 
 
 ## Version 1.2.3
-# Fix an issue with the id of the Green IT index   
+* Fix an issue with the id of the Green IT index   
 
 ## Version 1.2.1
 # Add the option to have the simulation for legacy module aggregation by Number of Artifacts (default option is still the Full Application mode), using at the application level a grade that is a module weighted grade by number of artifacts.  
-# Minor fixes
+* Minor fixes
 
 ## Version 1.2.0
-# Add the option to have the simulation at the module level
+* Add the option to have the simulation at the module level
 
 ## Version 1.1.0
 Rules grades :  
