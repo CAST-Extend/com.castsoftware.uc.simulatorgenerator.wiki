@@ -107,7 +107,7 @@ This release provides the following enhancements in the case the `Load violation
 * Fix an issue with the id of the Green IT index   
 
 ## Version 1.2.1
-# Add the option to have the simulation for legacy module aggregation by Number of Artifacts (default option is still the Full Application mode), using at the application level a grade that is a module weighted grade by number of artifacts.  
+* Add the option to have the simulation for legacy module aggregation by Number of Artifacts (default option is still the Full Application mode), using at the application level a grade that is a module weighted grade by number of artifacts.  
 * Minor fixes
 
 ## Version 1.2.0
