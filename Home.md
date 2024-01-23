@@ -94,7 +94,7 @@ None
 # Release Notes
 ## Version 1.3.3
 Change recommended Python version to 3.12 and add python plugin recommended versions  
-Add pyarrow plugin dependency to anticipate pandas future dependency to pyarrow
+Add pyarrow plugin dependency to anticipate pandas future dependency to pyarrow  
 Minor fixes  
 ## Version 1.3.2
 When load violations option is enabled :  
